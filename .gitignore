@@ -1,0 +1,7 @@
+# сборка / build output
+*.exe
+*.pdb
+*.dll
+
+# журналы диагностики / diagnostic logs
+tblm-*.txt
