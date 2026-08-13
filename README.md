@@ -11,17 +11,10 @@ no group policy and no shell extension can add an entry to it.
 TaskbarLockMenu does not try to modify that menu. It leaves it completely alone, waits
 for it to open, then draws its own small window right above it, styled to match:
 
-```
-   ┌──────────────────────────┐
-   │  ✓   Hide taskbar        │   ← this program
-   └──────────────────────────┘
-              8 px gap
-   ┌──────────────────────────┐
-   │      Task Manager        │   ← the real Windows menu, untouched
-   │      Taskbar settings    │
-   └──────────────────────────┘
-   ══════════════════════════════  taskbar
-```
+![TaskbarLockMenu above the Windows 11 taskbar context menu](preview.png)
+
+The top item is this program. The two below it are the real Windows menu, untouched —
+it is not redrawn, replaced or intercepted.
 
 The item toggles **auto-hide taskbar**, which normally takes three clicks through
 Settings. Clicking it applies immediately.
